@@ -4,7 +4,8 @@
 * multiple bank accounts
 * list recent transactions
 * show account balance
-* automatic transaction gathering from bank accounts
+* automatic/scheduled transaction gathering from bank accounts
+* simple/hands off config for automation
 * database to hold things
 * password authentication
 
